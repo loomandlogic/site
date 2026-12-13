@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Applications Mobiles | Bureaucratie95: Idle Clicker — Loom & Logic</title>
+    <title>Applications Mobiles | Scan Flow — Loom & Logic</title>
     <!-- Vercel Web Analytics -->
     <script>
         window.va = window.va || function () { 
@@ -43,26 +43,27 @@
     <!-- Header Navigation -->
     <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-800">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <a href="index.html" class="flex items-center group" aria-label="Loom & Logic Accueil">
+            <a href="index.html" class="flex items-center group" aria-label="Loom & Logic">
                 <img src="logo.png" alt="Loom & Logic" class="h-[96px] w-auto block object-contain [filter:brightness(0)_invert(10%)_sepia(40%)_saturate(2500%)_hue-rotate(190deg)_brightness(40%)_contrast(100%)] dark:[filter:brightness(0)_invert(1)] transition-all duration-200" />
             </a>
             <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
-                <a href="index.html#apropos" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">À propos</a>
-                <a href="index.html#offres" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Offres</a>
-                <a href="mobile_apps.html" class="text-brand-600 dark:text-brand-400 font-semibold transition-colors">Applications mobiles</a>
-                <a href="index.html#securite" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Sécurité & Souveraineté</a>
-                <a href="index.html#methode" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Méthode</a>
-                <a href="#contact" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Contact</a>
+                <a href="index.html#apropos" data-i18n="nav_about" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">À propos</a>
+                <a href="index.html#offres" data-i18n="nav_offers" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Offres</a>
+                <a href="mobile_apps.html" data-i18n="nav_apps" class="text-brand-600 dark:text-brand-500 font-semibold transition-colors">Applications mobiles</a>
+                <a href="index.html#securite" data-i18n="nav_security" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Sécurité &amp; Souveraineté</a>
+                <a href="index.html#methode" data-i18n="nav_method" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Méthode</a>
+                <a href="#contact" data-i18n="nav_contact" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Contact</a>
             </nav>
 
-            <div class="flex items-center gap-4">
-                <!-- Theme Toggle Button -->
+            <div class="flex items-center gap-3">
+                <button id="lang-toggle" type="button" aria-label="Switch language" class="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                    EN
+                </button>
                 <button id="theme-toggle" type="button" aria-label="Changer le thème" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
                     <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
                     <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
                 </button>
-                
-                <a href="#contact" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-brand-600 text-white font-medium text-sm hover:bg-brand-700 transition-colors shadow-sm">
+                <a href="#contact" data-i18n="nav_cta" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-brand-600 text-white font-medium text-sm hover:bg-brand-700 transition-colors shadow-sm">
                     Prendre contact
                 </a>
             </div>
@@ -74,101 +75,82 @@
         <section class="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
             <div class="text-center max-w-3xl mx-auto">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-950/50 border border-brand-200 dark:border-brand-800 text-brand-700 dark:text-brand-300 text-xs font-semibold uppercase tracking-wider mb-6">
-                    <i data-lucide="smartphone" class="w-3.5 h-3.5"></i> Android Natif • Kotlin & Jetpack Compose
+                    <i data-lucide="smartphone" class="w-3.5 h-3.5"></i> <span data-i18n="apps_badge">Android Natif • Kotlin, Jetpack Compose &amp; IA</span>
                 </div>
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-6 leading-tight">
-                    Développement d'applications <span class="text-brand-600 dark:text-brand-500">Android sur-mesure</span>.
+                <h1 data-i18n="apps_title" class="text-4xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-6 leading-tight">
+                    Développement d'applications <span class="text-brand-600 dark:text-brand-500">Android sur-mesure.</span>
                 </h1>
-                <p class="text-lg text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
-                    Conception de bout en bout d'applications mobiles natives, fluides et maintenables — du prototype jusqu'à la mise en production sur le Google Play Store.
+                <p data-i18n="apps_subtitle" class="text-lg text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
+                    Conception de bout en bout d'applications mobiles natives, fluides et connectées à vos outils métier — du prototype jusqu'à la mise en production sur le Google Play Store.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-brand-600 text-white font-semibold hover:bg-brand-700 transition-colors shadow-md">
-                        Discuter d'un projet mobile <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                        <span data-i18n="apps_cta_1">Discuter d'un projet mobile</span> <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
                     </a>
-                    <a href="#realisation" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-800 text-slate-700 dark:text-slate-200 font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
-                        Voir Bureaucratie95
+                    <a href="#scanflow" data-i18n="apps_cta_2" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-800 text-slate-700 dark:text-slate-200 font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                        Découvrir Scan Flow
                     </a>
                 </div>
-
-                <!-- Trust Badges -->
                 <div class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-medium text-slate-500 dark:text-slate-400">
-                    <div class="flex items-center justify-center gap-2">
-                        <i data-lucide="cpu" class="w-4 h-4 text-emerald-500"></i> 100% Natif Kotlin / Compose
-                    </div>
-                    <div class="flex items-center justify-center gap-2">
-                        <i data-lucide="play" class="w-4 h-4 text-emerald-500"></i> Publié sur Google Play
-                    </div>
-                    <div class="flex items-center justify-center gap-2">
-                        <i data-lucide="shield-check" class="w-4 h-4 text-emerald-500"></i> Code propre & maîtrisé
-                    </div>
+                    <div class="flex items-center justify-center gap-2"><i data-lucide="code-2" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="apps_t1">100% Natif Kotlin / Compose</span></div>
+                    <div class="flex items-center justify-center gap-2"><i data-lucide="sparkles" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="apps_t2">IA &amp; Intégrations Google Cloud</span></div>
+                    <div class="flex items-center justify-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="apps_t3">Sécurité &amp; Conformité Google Play</span></div>
                 </div>
             </div>
         </section>
 
-        <!-- Réalisation : Bureaucratie95: Idle Clicker -->
-        <section id="realisation" class="py-16 bg-slate-100/50 dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
+        <!-- Scan Flow Featured Section -->
+        <section id="scanflow" class="py-16 bg-slate-100/50 dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-12">
-                    <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-3">Application en production</h2>
-                    <p class="text-slate-600 dark:text-slate-400 text-sm">Un projet développé et poussé sur le Google Play Store de la conception jusqu'à la publication.</p>
+                    <h2 data-i18n="sf_sec_title" class="text-3xl font-bold text-slate-900 dark:text-white mb-3">Application phare : Scan Flow</h2>
+                    <p data-i18n="sf_sec_sub" class="text-slate-600 dark:text-slate-400 text-sm">L'assistant administratif mobile qui classe vos factures, devis et bons de commande directement dans votre Google Drive.</p>
                 </div>
 
-                <div class="bg-white dark:bg-slate-900 rounded-2xl p-8 border border-slate-200 dark:border-slate-800 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                <!-- Emplacement capture d'écran -->
-                <div class="lg:col-span-5 flex justify-center">
-                    <div class="w-[220px] bg-slate-950 border-[3px] border-slate-700 rounded-[32px] p-2.5 shadow-xl flex flex-col">
-                        <div class="w-14 h-1.5 bg-slate-700 rounded-full mx-auto mb-2"></div>
-                        <div class="w-full overflow-hidden rounded-[22px] bg-slate-900">
-                            <img src="B95_image.jpg" alt="Capture d'écran Bureaucratie95: Idle Clicker" class="w-full h-auto block">
-                        </div>
-                    </div>
-                </div>
-
-                    <!-- Détails -->
-                    <div class="lg:col-span-7 space-y-4">
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-brand-50 dark:bg-brand-950 text-brand-700 dark:text-brand-300 border border-brand-200 dark:border-brand-800">
-                                Google Play Store
-                            </span>
-                            <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-                                Kotlin &amp; Jetpack Compose
-                            </span>
-                            <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-                                Idle Clicker
-                            </span>
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                        <!-- Interactive Phone Preview + Gallery Tabs -->
+                        <div class="lg:col-span-5 flex flex-col items-center">
+                            <div class="w-full max-w-[270px] rounded-[2rem] overflow-hidden border-4 border-slate-800 shadow-2xl bg-slate-950">
+                                <img id="sf-preview-img" src="sf_home_fr.jpg" alt="Capture d'écran Scan Flow" class="w-full h-auto block object-cover" />
+                            </div>
+                            <div class="flex flex-wrap justify-center gap-2 mt-4">
+                                <button type="button" onclick="setSfShot('home')" id="shot-btn-home" data-i18n="shot_1" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-brand-600 text-white transition-colors">1. Capture</button>
+                                <button type="button" onclick="setSfShot('verif')" id="shot-btn-verif" data-i18n="shot_2" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">2. Extraction IA</button>
+                                <button type="button" onclick="setSfShot('drive')" id="shot-btn-drive" data-i18n="shot_3" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">3. Google Drive</button>
+                                <button type="button" onclick="setSfShot('sheet')" id="shot-btn-sheet" data-i18n="shot_4" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">4. Google Sheets</button>
+                            </div>
                         </div>
 
-                        <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
-                            Bureaucratie95: Idle Clicker
-                        </h3>
+                        <!-- Scan Flow Description -->
+                        <div class="lg:col-span-7 space-y-5">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span data-i18n="sf_status_badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-semibold">
+                                    <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span> En cours de publication sur Google Play
+                                </span>
+                                <span class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-medium">Kotlin &amp; Jetpack Compose</span>
+                                <span class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-medium">IA &amp; Google Drive API</span>
+                            </div>
 
-                        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-                            Jeu mobile idle clicker développé nativement sous Android avec Kotlin et Jetpack Compose. Conception de l'interface, mécanique de progression, équilibrage, persistance des données et mise en ligne sur le Google Play Store.
-                        </p>
+                            <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Scan Flow</h3>
+                            <p data-i18n="sf_desc" class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Prenez en photo une facture papier, importez un PDF ou dictez simplement un devis à la voix : Scan Flow extrait automatiquement le fournisseur, la date, la référence et les montants HT/TTC, renomme le fichier selon une nomenclature claire et le range dans votre propre Google Drive avec mise à jour d'un tableau de suivi Google Sheets.
+                            </p>
 
-                        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300 pt-1">
-                            <li class="flex items-center gap-2">
-                                <i data-lucide="check" class="w-4 h-4 text-brand-600 shrink-0"></i>
-                                <span>Interface réactive construite avec Jetpack Compose</span>
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <i data-lucide="check" class="w-4 h-4 text-brand-600 shrink-0"></i>
-                                <span>Cycle complet de publication et conformité Google Play</span>
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <i data-lucide="check" class="w-4 h-4 text-brand-600 shrink-0"></i>
-                                <span>Politique de confidentialité dédiée disponible</span>
-                            </li>
-                        </ul>
+                            <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+                                <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i> <span data-i18n="sf_f1"><strong>3 modes d'acquisition :</strong> photo caméra, import PDF ou dictée vocale (Pro IA)</span></li>
+                                <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i> <span data-i18n="sf_f2"><strong>Zéro serveur intermédiaire :</strong> fichiers rangés directement dans votre Google Drive &amp; Sheets</span></li>
+                                <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i> <span data-i18n="sf_f3"><strong>Validation humaine avant classement :</strong> contrôle rapide des montants et de la TVA</span></li>
+                            </ul>
 
-                        <div class="pt-4 flex flex-wrap items-center gap-4">
-                            <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-brand-600 text-white font-semibold text-sm hover:bg-brand-700 transition-colors">
-                                Échanger sur un projet similaire <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
-                            </a>
-                            <a href="bureaucratie95-privacy.html" class="text-sm font-medium text-brand-600 dark:text-brand-400 hover:underline">
-                                Politique de confidentialité →
-                            </a>
+                            <div class="pt-2 flex flex-wrap items-center gap-4">
+                                <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-brand-600 text-white font-semibold text-sm hover:bg-brand-700 transition-colors shadow-sm">
+                                    <span data-i18n="sf_cta_1">Demander un accès anticipé / projet similaire</span> <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                                </a>
+                                <a href="scanflow-privacy.html" data-i18n="sf_cta_2" class="text-sm font-medium text-brand-600 dark:text-brand-400 hover:underline">
+                                    Politique de confidentialité →
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -179,38 +161,39 @@
         <section id="contact" class="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-white dark:bg-slate-900 p-8 sm:p-12 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
                 <div class="text-center mb-8">
-                    <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-2">Un projet d'application Android ?</h2>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">Décrivez brièvement votre besoin. Premier échange sans engagement.</p>
+                    <h2 data-i18n="cont_title" class="text-3xl font-bold text-slate-900 dark:text-white mb-2">Un projet d'application Android ?</h2>
+                    <p data-i18n="cont_sub" class="text-sm text-slate-600 dark:text-slate-400">Décrivez brièvement votre besoin. Premier échange sans engagement.</p>
                 </div>
-
-                <form action="https://api.web3forms.com/submit" method="POST" id="contact-form" class="space-y-4">
+                <form action="https://web3forms.com" method="POST" id="contact-form" class="space-y-4">
                     <input type="hidden" name="access_key" value="f63e544a-38ac-435e-ab33-57b9e7bd675a">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
-                            <label for="name" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Nom complet</label>
+                            <label for="name" data-i18n="form_name" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Nom complet</label>
                             <input type="text" id="name" name="nom" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm focus:ring-2 focus:ring-brand-500 outline-none">
                         </div>
                         <div>
-                            <label for="email" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Adresse e-mail</label>
+
+                        <div>
+                            <label for="email" data-i18n="form_email" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Adresse e-mail</label>
                             <input type="email" id="email" name="email" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm focus:ring-2 focus:ring-brand-500 outline-none">
                         </div>
                     </div>
                     <div>
-                        <label for="message" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Description succincte du besoin</label>
+                        <label for="message" data-i18n="form_msg" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Description succincte du besoin</label>
                         <textarea id="message" name="message" rows="4" required placeholder="Ex: développer une application Android interne ou grand public..." class="w-full px-4 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm focus:ring-2 focus:ring-brand-500 outline-none"></textarea>
                     </div>
-                    <button type="submit" class="w-full py-3 px-6 rounded-lg bg-brand-600 text-white font-semibold hover:bg-brand-700 transition-colors shadow-md text-sm">
+                    <button type="submit" data-i18n="form_submit" class="w-full py-3 px-6 rounded-lg bg-brand-600 text-white font-semibold hover:bg-brand-700 transition-colors shadow-md text-sm">
                         Envoyer la demande
                     </button>
                     <p class="text-[11px] text-slate-500 dark:text-slate-400 text-center flex items-center justify-center gap-1 mt-2">
-                        <i data-lucide="lock" class="w-3 h-3"></i> Vos informations sont strictement utilisées pour répondre à votre demande.
+                        <i data-lucide="lock" class="w-3 h-3"></i> <span data-i18n="form_privacy">Vos informations sont strictement utilisées pour répondre à votre demande.</span>
                     </p>
                 </form>
 
                 <div id="form-success" class="hidden text-center py-8">
                     <i data-lucide="check-circle" class="w-12 h-12 text-emerald-500 mx-auto mb-3"></i>
-                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">Message envoyé !</h3>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">Merci pour votre intérêt. Je reviens vers vous sous 24h.</p>
+                    <h3 data-i18n="form_ok_title" class="text-xl font-bold text-slate-900 dark:text-white mb-1">Message envoyé !</h3>
+                    <p data-i18n="form_ok_desc" class="text-sm text-slate-600 dark:text-slate-400">Merci pour votre intérêt. Je reviens vers vous sous 24h.</p>
                 </div>
             </div>
         </section>
@@ -219,24 +202,140 @@
     <!-- Footer -->
     <footer class="border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-950 text-xs text-slate-500 dark:text-slate-400">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
-            <div>
-                <strong>Loom & Logic</strong> © 2026 — Intégration No-Code & IA pour TPE/PME
+            <div data-i18n="footer_copy">
+                <strong>Loom &amp; Logic</strong> © 2026 — Intégration No-Code &amp; IA pour TPE/PME
             </div>
             <div class="flex flex-wrap justify-center gap-6">
-                <a href="mentions-legales.html" class="hover:underline">Mentions légales</a>
-                <a href="mentions-legales.html#confidentialite" class="hover:underline">Confidentialité</a>
-                <a href="bureaucratie95-privacy.html" class="hover:underline">Confidentialité Bureaucratie 95</a>
+                <a href="mentions-legales.html" data-i18n="footer_legal" class="hover:underline">Mentions légales</a>
+                <a href="mentions-legales.html#confidentialite" data-i18n="footer_priv" class="hover:underline">Confidentialité</a>
+                <a href="scanflow-privacy.html" data-i18n="footer_sf" class="hover:underline">Confidentialité Scan Flow</a>
+                <a href="bureaucratie95-privacy.html" data-i18n="footer_b95" class="hover:underline">Confidentialité Bureaucratie 95</a>
             </div>
         </div>
     </footer>
 
-    <!-- JavaScript Logic -->
     <script>
         lucide.createIcons();
 
         const themeToggleBtn = document.getElementById('theme-toggle');
         themeToggleBtn.addEventListener('click', () => {
             document.documentElement.classList.toggle('dark');
+        });
+
+        const translations = {
+            fr: {
+                page_title: "Applications Mobiles | Scan Flow — Loom & Logic",
+                nav_about: "À propos", nav_offers: "Offres", nav_apps: "Applications mobiles",
+                nav_security: "Sécurité & Souveraineté", nav_method: "Méthode", nav_contact: "Contact", nav_cta: "Prendre contact",
+                hero_badge: "Android Natif • Kotlin & Jetpack Compose • IA",
+                hero_title: 'Développement d\'applications Android <span class="text-brand-600 dark:text-brand-500">sur-mesure &amp; IA.</span>',
+                hero_subtitle: "Conception de bout en bout d'applications mobiles natives, fluides et connectées — du prototype jusqu'à la mise en production sur le Google Play Store.",
+                hero_cta_1: "Discuter d'un projet mobile", hero_cta_2: "Découvrir Scan Flow",
+                trust_1: "100% Natif Kotlin / Compose", trust_2: "Intégration IA & Google Workspace", trust_3: "Code propre & maîtrisé",
+                prod_title: "Application phare", prod_sub: "Conçue pour automatiser la gestion documentaire des artisans, TPE et indépendants.",
+                sf_badge_status: "En cours de publication (Google Play)",
+                sf_title: "Scan Flow : Factures, Devis &amp; IA",
+                sf_desc: "Prenez en photo une facture papier, importez un PDF ou dictez une commande à la voix : l'IA extrait automatiquement le fournisseur, la date, la référence et les montants HT/TTC, renomme le fichier et le classe dans votre Google Drive avec mise à jour d'un tableau de suivi Google Sheets.",
+                sf_f1: "Capture photo, import PDF ou dictée vocale (Pro IA)",
+                sf_f2: "Extraction intelligente (Fournisseur, Date, Réf, HT/TTC, TVA)",
+                sf_f3: "Classement auto Google Drive + suivi Google Sheets en temps réel",
+                sf_cta: "Demander une démo", sf_privacy: "Politique de confidentialité →",
+                cap_1: "1. Capture photo, PDF ou note vocale", cap_2: "2. Extraction IA & vérification rapide",
+                cap_3: "3. Classement auto dans Google Drive", cap_4: "4. Tableau Google Sheets à jour",
+                other_title: "Autre application publiée",
+                b95_title: "Bureaucratie 95: Idle Clicker",
+                b95_desc: "Jeu mobile satirique développé nativement sous Android avec Kotlin et Jetpack Compose. Mécaniques de progression, sauvegardes cloud Google Play Jeux et publication en production.",
+                b95_privacy: "Confidentialité Bureaucratie 95 →",
+                cont_title: "Un projet d'application Android ?", cont_sub: "Décrivez brièvement votre besoin. Premier échange sans engagement.",
+                form_name: "Nom complet", form_email: "Adresse e-mail", form_msg: "Description succincte du besoin",
+                form_placeholder: "Ex: développer une application Android métier connectée à nos outils...",
+                form_submit: "Envoyer la demande", form_privacy: "Vos informations sont strictement utilisées pour répondre à votre demande.",
+                form_ok_title: "Message envoyé !", form_ok_desc: "Merci pour votre intérêt. Je reviens vers vous sous 24h.",
+                footer_copy: '<strong>Loom &amp; Logic</strong> © 2026 — Intégration No-Code &amp; IA pour TPE/PME',
+                footer_legal: "Mentions légales", footer_priv: "Confidentialité", footer_sf: "Confidentialité Scan Flow", footer_b95: "Confidentialité Bureaucratie 95"
+            },
+            en: {
+                page_title: "Mobile Apps | Scan Flow — Loom & Logic",
+                nav_about: "About", nav_offers: "Services", nav_apps: "Mobile Apps",
+                nav_security: "Security & Privacy", nav_method: "How It Works", nav_contact: "Contact", nav_cta: "Book a Call",
+                hero_badge: "Native Android • Kotlin & Jetpack Compose • AI",
+                hero_title: 'Custom Android App Development <span class="text-brand-600 dark:text-brand-500">&amp; Practical AI.</span>',
+                hero_subtitle: "End-to-end native Android apps built for speed, reliability, and seamless cloud integration—from early prototype to Google Play launch.",
+                hero_cta_1: "Discuss a Mobile Project", hero_cta_2: "Explore Scan Flow",
+                trust_1: "100% Native Kotlin / Compose", trust_2: "AI & Google Workspace Ready", trust_3: "Clean, Maintainable Code",
+                prod_title: "Flagship App", prod_sub: "Built to take paperwork and receipt entry off the plate of tradespeople and small businesses.",
+                sf_badge_status: "Publishing in Progress (Google Play)",
+                sf_title: "Scan Flow: AI Receipt &amp; Invoice Scanner",
+                sf_desc: "Snap a paper receipt, import a PDF, or dictate an order by voice: AI extracts the vendor, date, reference, and tax totals, renames the file cleanly, and files it straight into your Google Drive while updating a live Google Sheets tracker.",
+                sf_f1: "Camera scan, PDF import, or voice dictation (Pro AI)",
+                sf_f2: "Smart field extraction (Vendor, Date, Ref, Net/Gross, Tax)",
+                sf_f3: "Auto-filing to Google Drive + live Google Sheets log",
+                sf_cta: "Request a Demo", sf_privacy: "Privacy Policy →",
+                cap_1: "1. Scan, import PDF, or dictate", cap_2: "2. AI extraction & quick review",
+                cap_3: "3. Auto-organized in Google Drive", cap_4: "4. Live Google Sheets ledger",
+                other_title: "Also on Google Play",
+                b95_title: "Bureaucracy 95: Idle Clicker",
+                b95_desc: "Satirical idle clicker built natively in Kotlin and Jetpack Compose, featuring progression mechanics, Play Games cloud saves, and full Google Play production release.",
+                b95_privacy: "Bureaucracy 95 Privacy →",
+                cont_title: "Have an Android App in Mind?", cont_sub: "Tell me briefly what you want to build. Free intro chat, zero pressure.",
+                form_name: "Your Name", form_email: "Work Email", form_msg: "Project Summary",
+                form_placeholder: "E.g., build a custom Android field app synced with our tools...",
+                form_submit: "Send Message", form_privacy: "Your details are only used to reply to your message—never shared.",
+                form_ok_title: "Message Received!", form_ok_desc: "Thanks for reaching out. I'll get back to you within 24 hours.",
+                footer_copy: '<strong>Loom &amp; Logic</strong> © 2026 — No-Code &amp; AI Automation for Small Businesses',
+                footer_legal: "Legal Notice", footer_priv: "Privacy Policy", footer_sf: "Scan Flow Privacy", footer_b95: "Bureaucracy 95 Privacy"
+            }
+        };
+
+        let currentSfShot = 'home';
+
+        const sfShots = {
+            home: "ecran_principal_fr.jpg",
+            verif: "save_file_fr.jpg",
+            drive: "arborescence_fr.jpg",
+            sheet: "g_sheet_fr.jpg"
+        };
+
+        function setSfShot(key) {
+            currentSfShot = key;
+            const lang = document.documentElement.lang === 'en' ? 'en' : 'fr';
+            const img = document.getElementById('sf-preview-img');
+            if (img && sfShots[key]) {
+                img.src = sfShots[key].replace('_fr.jpg', `_${lang}.jpg`);
+            }
+
+            ['home', 'verif', 'drive', 'sheet'].forEach(k => {
+                const btn = document.getElementById('shot-btn-' + k);
+                if (!btn) return;
+                if (k === key) {
+                    btn.className = "px-3 py-1.5 rounded-lg text-xs font-semibold bg-brand-600 text-white transition-colors";
+                } else {
+                    btn.className = "px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors";
+                }
+            });
+        }
+        
+        function setLanguage(lang) {
+            const dict = translations[lang] || translations.fr;
+            document.documentElement.lang = lang;
+            document.title = dict.page_title;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) el.innerHTML = dict[key];
+            });
+            const msgInput = document.getElementById('message');
+            if (msgInput && dict.form_placeholder) msgInput.placeholder = dict.form_placeholder;
+            const langBtn = document.getElementById('lang-toggle');
+            if (langBtn) langBtn.textContent = lang === 'fr' ? 'EN' : 'FR';
+            localStorage.setItem('site_lang', lang);
+        }
+
+        const savedLang = localStorage.getItem('site_lang');
+        const browserLang = (navigator.language || navigator.userLanguage || 'fr').toLowerCase();
+        setLanguage(savedLang ? savedLang : (browserLang.startsWith('fr') ? 'fr' : 'en'));
+
+        document.getElementById('lang-toggle').addEventListener('click', () => {
+            setLanguage(document.documentElement.lang === 'en' ? 'fr' : 'en');
         });
     </script>
 </body>
