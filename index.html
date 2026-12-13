@@ -364,16 +364,7 @@
 
     <script>
         lucide.createIcons();
-
-        const VIDEO_URL = "https://youtu.be";
-        if (VIDEO_URL) {
-            const box = document.getElementById('video-box');
-            const yt = VIDEO_URL.match(/(?:youtu\.be\/|v=)([\w-]{11})/);
-            box.innerHTML = yt
-                ? `<iframe class="w-full h-full" src="https://youtube-nocookie.com{yt[1]}" title="Loom & Logic Presentation" allowfullscreen></iframe>`
-                : `<video class="w-full h-full" src="${VIDEO_URL}" controls preload="metadata"></video>`;
-        }
-
+        
         const themeToggleBtn = document.getElementById('theme-toggle');
         themeToggleBtn.addEventListener('click', () => {
             document.documentElement.classList.toggle('dark');
