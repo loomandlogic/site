@@ -43,26 +43,27 @@
     <!-- Header Navigation -->
     <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-800">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <a href="#" class="flex items-center group" aria-label="Loom & Logic Accueil">
+            <a href="#" class="flex items-center group" aria-label="Loom & Logic">
                 <img src="logo.png" alt="Loom & Logic" class="h-[96px] w-auto block object-contain [filter:brightness(0)_invert(10%)_sepia(40%)_saturate(2500%)_hue-rotate(190deg)_brightness(40%)_contrast(100%)] dark:[filter:brightness(0)_invert(1)] transition-all duration-200" />
             </a>
             <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
-                <a href="#apropos" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">À propos</a>
-                <a href="#offres" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Offres</a>
-                <a href="mobile_apps.html" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Applications mobiles</a>
-                <a href="#securite" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Sécurité & Souveraineté</a>
-                <a href="#methode" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Méthode</a>
-                <a href="#contact" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Contact</a>
+                <a href="#apropos" data-i18n="nav_about" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">À propos</a>
+                <a href="#offres" data-i18n="nav_offers" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Offres</a>
+                <a href="mobile_apps.html" data-i18n="nav_apps" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Applications mobiles</a>
+                <a href="#securite" data-i18n="nav_security" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Sécurité &amp; Souveraineté</a>
+                <a href="#methode" data-i18n="nav_method" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Méthode</a>
+                <a href="#contact" data-i18n="nav_contact" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Contact</a>
             </nav>
 
-            <div class="flex items-center gap-4">
-                <!-- Theme Toggle Button -->
+            <div class="flex items-center gap-3">
+                <button id="lang-toggle" type="button" aria-label="Switch language" class="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                    EN
+                </button>
                 <button id="theme-toggle" type="button" aria-label="Changer le thème" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
                     <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
                     <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
                 </button>
-                
-                <a href="#contact" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-brand-600 text-white font-medium text-sm hover:bg-brand-700 transition-colors shadow-sm">
+                <a href="#contact" data-i18n="nav_cta" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-brand-600 text-white font-medium text-sm hover:bg-brand-700 transition-colors shadow-sm">
                     Prendre contact
                 </a>
             </div>
@@ -74,38 +75,31 @@
         <section class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
             <div class="text-center max-w-3xl mx-auto">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-950/50 border border-brand-200 dark:border-brand-800 text-brand-700 dark:text-brand-300 text-xs font-semibold uppercase tracking-wider mb-6">
-                    <i data-lucide="zap" class="w-3.5 h-3.5"></i> Automation No-Code & IA pour TPE/PME
+                    <i data-lucide="zap" class="w-3.5 h-3.5"></i> <span data-i18n="hero_badge">Automation No-Code &amp; IA pour TPE/PME</span>
                 </div>
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-6 leading-tight">
+                <h1 data-i18n="hero_title" class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-6 leading-tight">
                     Gagnez jusqu'à <span class="text-brand-600 dark:text-brand-500">10h par semaine</span> sur vos tâches répétitives.
                 </h1>
-                <p class="text-lg text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
-                    Loom & Logic conçoit des pipelines automatisés et sécurisés pour libérer vos équipes du travail administratif sans valeur ajoutée.
+                <p data-i18n="hero_subtitle" class="text-lg text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
+                    Loom &amp; Logic conçoit des pipelines automatisés et sécurisés pour libérer vos équipes du travail administratif sans valeur ajoutée.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-brand-600 text-white font-semibold hover:bg-brand-700 transition-colors shadow-md">
-                        Échanger sur votre projet <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                        <span data-i18n="hero_cta_primary">Échanger sur votre projet</span> <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
                     </a>
-                    <a href="#offres" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-800 text-slate-700 dark:text-slate-200 font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                    <a href="#offres" data-i18n="hero_cta_secondary" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-800 text-slate-700 dark:text-slate-200 font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
                         Découvrir les offres
                     </a>
                 </div>
-
-                <!-- Trust Badges -->
                 <div class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-medium text-slate-500 dark:text-slate-400">
-                    <div class="flex items-center justify-center gap-2">
-                        <i data-lucide="shield-check" class="w-4 h-4 text-emerald-500"></i> 100% Souverain & RGPD (Mistral)
-                    </div>
-                    <div class="flex items-center justify-center gap-2">
-                        <i data-lucide="dollar-sign" class="w-4 h-4 text-emerald-500"></i> Aucun abonnement caché
-                    </div>
-                    <div class="flex items-center justify-center gap-2">
-                        <i data-lucide="clock" class="w-4 h-4 text-emerald-500"></i> Déploiement rapide
-                    </div>
+                    <div class="flex items-center justify-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="trust_1">100% Souverain &amp; RGPD (Mistral)</span></div>
+                    <div class="flex items-center justify-center gap-2"><i data-lucide="dollar-sign" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="trust_2">Aucun abonnement caché</span></div>
+                    <div class="flex items-center justify-center gap-2"><i data-lucide="clock" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="trust_3">Déploiement rapide</span></div>
                 </div>
             </div>
         </section>
 
+        <!-- À propos -->
         <section id="apropos" class="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
                 <div>
@@ -113,22 +107,21 @@
                         <img src="antoine.jpg" alt="Antoine Gaucherand, fondateur de Loom & Logic" class="w-24 h-24 rounded-full object-cover border-2 border-brand-600">
                         <div>
                             <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Antoine Gaucherand</h2>
-                            <p class="text-sm text-slate-500 dark:text-slate-400">Fondateur de Loom &amp; Logic</p>
+                            <p data-i18n="about_role" class="text-sm text-slate-500 dark:text-slate-400">Fondateur de Loom &amp; Logic</p>
                         </div>
                     </div>
                     <div class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        <p>J'accompagne les TPE, PME et dirigeants pour automatiser leurs tâches répétitives, structurer leurs flux de données et intégrer l'IA dans leur quotidien.</p>
-                        <p><strong class="text-slate-900 dark:text-white">Tout a commencé sur un chantier.</strong> Avec ma compagne, nous avons rénové seuls une maison en pierre bicentenaire : gros œuvre, électricité, plomberie, finitions. Partir de zéro, analyser un problème, se former en autodidacte et exécuter avec rigueur : c'est la démarche que j'applique aujourd'hui au digital, au service de votre entreprise.</p>
+                        <p data-i18n="about_p1">J'accompagne les TPE, PME et dirigeants pour automatiser leurs tâches répétitives, structurer leurs flux de données et intégrer l'IA dans leur quotidien.</p>
+                        <p data-i18n="about_p2"><strong class="text-slate-900 dark:text-white">Tout a commencé sur un chantier.</strong> Avec ma compagne, nous avons rénové seuls une maison en pierre bicentenaire : gros œuvre, électricité, plomberie, finitions. Partir de zéro, analyser un problème, se former en autodidacte et exécuter avec rigueur : c'est la démarche que j'applique aujourd'hui au digital, au service de votre entreprise.</p>
                     </div>
                 </div>
-                <!-- Espace vidéo -->
                 <div>
                     <div id="video-box" class="aspect-video w-full rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 flex items-center justify-center">
                         <div class="text-center text-slate-500 dark:text-slate-400 px-6">
                             <i data-lucide="play-circle" class="w-12 h-12 mx-auto mb-2 text-brand-600"></i>
                         </div>
                     </div>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-2 text-center">Une démo concrète d'automatisation en moins de 2 minutes.</p>
+                    <p data-i18n="video_caption" class="text-xs text-slate-500 dark:text-slate-400 mt-2 text-center">Une démo concrète d'automatisation en moins de 2 minutes.</p>
                 </div>
             </div>
         </section>
@@ -137,119 +130,108 @@
         <section id="offres" class="py-16 bg-slate-100/50 dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-12">
-                    <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-3">Formules d'accompagnement</h2>
-                    <p class="text-slate-600 dark:text-slate-400 text-sm">Une tarification transparente, sans engagement ni frais cachés. L'audit (350 €) est 100% déductible si vous poursuivez avec une offre.</p>
+                    <h2 data-i18n="offers_title" class="text-3xl font-bold text-slate-900 dark:text-white mb-3">Formules d'accompagnement</h2>
+                    <p data-i18n="offers_subtitle" class="text-slate-600 dark:text-slate-400 text-sm">Une tarification transparente, sans engagement ni frais cachés. L'audit (350 €) est 100% déductible si vous poursuivez avec une offre.</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Pack 1 : Diagnostic -->
+                    <!-- Pack 1 -->
                     <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-blue-500/50 transition-colors">
                         <div>
-                            <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-600 flex items-center justify-center mb-4">
-                                <i data-lucide="search" class="w-5 h-5"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">Diagnostic & Cartographie</h3>
-                            <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Audit & modélisation de vos flux actuels.</p>
-                            <div class="text-3xl font-extrabold text-slate-900 dark:text-white mb-6">350 € <span class="text-xs font-normal text-slate-500">HT</span></div>
+                            <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-600 flex items-center justify-center mb-4"><i data-lucide="search" class="w-5 h-5"></i></div>
+                            <h3 data-i18n="p1_title" class="text-xl font-bold text-slate-900 dark:text-white mb-1">Diagnostic &amp; Cartographie</h3>
+                            <p data-i18n="p1_sub" class="text-xs text-slate-500 dark:text-slate-400 mb-4">Audit &amp; modélisation de vos flux actuels.</p>
+                            <div class="text-3xl font-extrabold text-slate-900 dark:text-white mb-6">350 € <span data-i18n="vat_excl" class="text-xs font-normal text-slate-500">HT</span></div>
                             <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-300 mb-6">
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span>Analyse de l'existant (AS-IS)</span></li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span>Schéma cible Miro (TO-BE)</span></li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span><strong class="font-bold">Déduit à 100%</strong> si suite accordée</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p1_f1">Analyse de l'existant (AS-IS)</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p1_f2">Schéma cible Miro (TO-BE)</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p1_f3"><strong class="font-bold">Déduit à 100%</strong> si suite accordée</span></li>
                             </ul>
                         </div>
-                        <a href="#contact" class="w-full py-2.5 px-4 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm text-center hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">Commander un audit</a>
+                        <a href="#contact" data-i18n="p1_cta" class="w-full py-2.5 px-4 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm text-center hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">Commander un audit</a>
                     </div>
 
-                    <!-- Pack 2 : Pipeline d'Automation -->
+                    <!-- Pack 2 -->
                     <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border-2 border-blue-600 flex flex-col justify-between shadow-lg relative">
-                        <div class="absolute -top-3 right-6 bg-blue-600 text-white text-[10px] font-bold tracking-wider uppercase px-2.5 py-0.5 rounded-full">Recommandé</div>
+                        <div data-i18n="p2_badge" class="absolute -top-3 right-6 bg-blue-600 text-white text-[10px] font-bold tracking-wider uppercase px-2.5 py-0.5 rounded-full">Recommandé</div>
                         <div>
-                            <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-600 flex items-center justify-center mb-4">
-                                <i data-lucide="workflow" class="w-5 h-5"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">Pipeline d'Automation</h3>
-                            <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Interconnexion de vos outils métier.</p>
-                            
+                            <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-600 flex items-center justify-center mb-4"><i data-lucide="workflow" class="w-5 h-5"></i></div>
+                            <h3 data-i18n="p2_title" class="text-xl font-bold text-slate-900 dark:text-white mb-1">Pipeline d'Automation</h3>
+                            <p data-i18n="p2_sub" class="text-xs text-slate-500 dark:text-slate-400 mb-4">Interconnexion de vos outils métier.</p>
                             <div class="mb-6 space-y-1">
-                                <div class="text-xs text-slate-500 dark:text-slate-400">Sans audit : 980 € HT</div>
-                                <div class="text-3xl font-extrabold text-slate-900 dark:text-white">630 € <span class="text-xs font-normal text-slate-500">HT</span></div>
-                                <p class="text-[11px] text-blue-600 dark:text-blue-400 font-medium">après un audit (350 € déduits).</p>
+                                <div data-i18n="p2_no_audit" class="text-xs text-slate-500 dark:text-slate-400">Sans audit : 980 € HT</div>
+                                <div class="text-3xl font-extrabold text-slate-900 dark:text-white">630 € <span data-i18n="vat_excl" class="text-xs font-normal text-slate-500">HT</span></div>
+                                <p data-i18n="p2_after_audit" class="text-[11px] text-blue-600 dark:text-blue-400 font-medium">après un audit (350 € déduits).</p>
                             </div>
-
                             <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-300 mb-6">
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> Liaison CRM, Mails, Formulaires</li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> Automatisation sur-mesure (Make)</li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> Tests & documentation livrée</li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p2_f1">Liaison CRM, Mails, Formulaires</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p2_f2">Automatisation sur-mesure (Make)</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p2_f3">Tests &amp; documentation livrée</span></li>
                             </ul>
                         </div>
-                        <a href="#contact" class="w-full py-2.5 px-4 rounded-lg bg-blue-600 text-white font-medium text-sm text-center hover:bg-blue-700 transition-colors">Lancer un projet</a>
+                        <a href="#contact" data-i18n="p2_cta" class="w-full py-2.5 px-4 rounded-lg bg-blue-600 text-white font-medium text-sm text-center hover:bg-blue-700 transition-colors">Lancer un projet</a>
                     </div>
 
-                    <!-- Pack 3 : Assistant Doc & IA -->
+                    <!-- Pack 3 -->
                     <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-blue-500/50 transition-colors">
                         <div>
-                            <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-600 flex items-center justify-center mb-4">
-                                <i data-lucide="bot" class="w-5 h-5"></i>
-                            </div>
-                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">Assistant Doc & IA</h3>
-                            <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Traitement intelligent de documents.</p>
-                            
+                            <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-600 flex items-center justify-center mb-4"><i data-lucide="bot" class="w-5 h-5"></i></div>
+                            <h3 data-i18n="p3_title" class="text-xl font-bold text-slate-900 dark:text-white mb-1">Assistant Doc &amp; IA</h3>
+                            <p data-i18n="p3_sub" class="text-xs text-slate-500 dark:text-slate-400 mb-4">Traitement intelligent de documents.</p>
                             <div class="mb-6 space-y-1">
-                                <div class="text-xs text-slate-500 dark:text-slate-400">Sans audit : 1 650 € HT</div>
-                                <div class="text-3xl font-extrabold text-slate-900 dark:text-white">1 300 € <span class="text-xs font-normal text-slate-500">HT</span></div>
-                                <p class="text-[11px] text-blue-600 dark:text-blue-400 font-medium">après un audit (350 € déduits).</p>
+                                <div data-i18n="p3_no_audit" class="text-xs text-slate-500 dark:text-slate-400">Sans audit : 1 650 € HT</div>
+                                <div class="text-3xl font-extrabold text-slate-900 dark:text-white">1 300 € <span data-i18n="vat_excl" class="text-xs font-normal text-slate-500">HT</span></div>
+                                <p data-i18n="p3_after_audit" class="text-[11px] text-blue-600 dark:text-blue-400 font-medium">après un audit (350 € déduits).</p>
                             </div>
-
                             <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-300 mb-6">
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> Extraction auto de factures / devis</li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> Intégration IA Mistral AI / Gemini / OpenAI</li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> Validation humaine sécurisée</li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p3_f1">Extraction auto de factures / devis</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p3_f2">Intégration IA Mistral AI / Gemini / OpenAI</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p3_f3">Validation humaine sécurisée</span></li>
                             </ul>
                         </div>
-                        <a href="#contact" class="w-full py-2.5 px-4 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm text-center hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">Intégrer l'IA</a>
+                        <a href="#contact" data-i18n="p3_cta" class="w-full py-2.5 px-4 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm text-center hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">Intégrer l'IA</a>
                     </div>
 
-                    <!-- Solution Sur-Mesure -->
+                    <!-- Pack 4 : Projet Sur-Mesure -->
                     <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-blue-500/50 transition-colors">
                         <div>
                             <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-600 flex items-center justify-center mb-4">
                                 <i data-lucide="settings" class="w-5 h-5"></i>
                             </div>
-                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">Projet Sur-Mesure</h3>
-                            <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Architecture & workflows complexes sur devis.</p>
-                            
+                            <h3 data-i18n="p4_title" class="text-xl font-bold text-slate-900 dark:text-white mb-1">Projet Sur-Mesure</h3>
+                            <p data-i18n="p4_sub" class="text-xs text-slate-500 dark:text-slate-400 mb-4">Architecture &amp; workflows complexes sur devis.</p>
                             <div class="mb-6">
                                 <div class="flex items-baseline gap-2">
-                                    <span class="text-3xl font-extrabold text-slate-900 dark:text-white">Sur devis</span>
+                                    <span data-i18n="p4_price" class="text-3xl font-extrabold text-slate-900 dark:text-white">Sur devis</span>
                                 </div>
-                                <p class="text-[11px] text-blue-600 dark:text-blue-400 font-medium mt-1">Audit préalable inclus ou déductible.</p>
+                                <p data-i18n="p4_note" class="text-[11px] text-blue-600 dark:text-blue-400 font-medium mt-1">Audit préalable inclus ou déductible.</p>
                             </div>
                             <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-300 mb-6">
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i>Analyse d'architecture dédiée</li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i>Workflows multi-outils & APIs complexes</li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i>Accompagnement & formation sur-mesure</li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i><span data-i18n="p4_f1">Analyse d'architecture dédiée</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i><span data-i18n="p4_f2">Workflows multi-outils &amp; APIs complexes</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i><span data-i18n="p4_f3">Accompagnement &amp; formation sur-mesure</span></li>
                             </ul>
                         </div>
-                        <a href="#contact" class="w-full py-2.5 px-4 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm text-center hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">Discuter d'un projet</a>
+                        <a href="#contact" data-i18n="p4_cta" class="w-full py-2.5 px-4 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm text-center hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">Discuter d'un projet</a>
                     </div>
 
-                    <!-- Option Maintenance & Évolution continue -->
+                    <!-- Pack 5 : Maintenance & Évolution -->
                     <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-blue-500/50 transition-colors">
                         <div>
                             <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-600 flex items-center justify-center mb-4">
                                 <i data-lucide="activity" class="w-5 h-5"></i>
                             </div>
-                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">Maintenance & Évolution</h3>
-                            <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Sérénité et continuité sur le long terme.</p>
-                            <div class="text-3xl font-extrabold text-slate-900 dark:text-white mb-6">120 € <span class="text-xs font-normal text-slate-500">HT / mois</span></div>
+                            <h3 data-i18n="p5_title" class="text-xl font-bold text-slate-900 dark:text-white mb-1">Maintenance &amp; Évolution</h3>
+                            <p data-i18n="p5_sub" class="text-xs text-slate-500 dark:text-slate-400 mb-4">Sérénité et continuité sur le long terme.</p>
+                            <div class="text-3xl font-extrabold text-slate-900 dark:text-white mb-6">120 € <span data-i18n="p5_unit" class="text-xs font-normal text-slate-500">HT / mois</span></div>
                             <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-300 mb-6">
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span>Mises à jour régulières des API</span></li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span>Surveillance et correction des scénarios</span></li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span>Ajout continu de fonctionnalités</span></li>
-                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span>Sans engagement</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p5_f1">Mises à jour régulières des API</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p5_f2">Surveillance et correction des scénarios</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p5_f3">Ajout continu de fonctionnalités</span></li>
+                                <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i> <span data-i18n="p5_f4">Sans engagement</span></li>
                             </ul>
                         </div>
-                        <a href="#contact" class="w-full py-2.5 px-4 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm text-center hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">Opter pour le suivi</a>
+                        <a href="#contact" data-i18n="p5_cta" class="w-full py-2.5 px-4 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm text-center hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">Opter pour le suivi</a>
                     </div>
                 </div>
             </div>
@@ -258,33 +240,24 @@
         <!-- Sécurité & Valeurs Section -->
         <section id="securite" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-12">
-                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-3">Une approche fiable & transparente</h2>
-                <p class="text-slate-600 dark:text-slate-400 text-sm">Vos données restent sous votre contrôle strict.</p>
+                <h2 data-i18n="sec_title" class="text-3xl font-bold text-slate-900 dark:text-white mb-3">Une approche fiable &amp; transparente</h2>
+                <p data-i18n="sec_sub" class="text-slate-600 dark:text-slate-400 text-sm">Vos données restent sous votre contrôle strict.</p>
             </div>
-
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800">
                     <i data-lucide="shield-check" class="w-8 h-8 text-brand-600 mb-4"></i>
-                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Sécurité & Souveraineté</h3>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">
-                        Intégration recommandée avec <strong>Mistral AI</strong> (France/Europe) pour garantir la conformité RGPD et la souveraineté de vos données sensibles.
-                    </p>
+                    <h3 data-i18n="sec1_title" class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Sécurité &amp; Souveraineté</h3>
+                    <p data-i18n="sec1_desc" class="text-sm text-slate-600 dark:text-slate-400">Intégration recommandée avec <strong>Mistral AI</strong> (France/Europe) pour garantir la conformité RGPD et la souveraineté de vos données sensibles.</p>
                 </div>
-
                 <div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800">
                     <i data-lucide="database" class="w-8 h-8 text-brand-600 mb-4"></i>
-                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Transparence des coûts</h3>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">
-                        Aucune marge cachée sur vos abonnements. Vos comptes d'outils (Make, API) restent votre propriété directe au prix coûtant (sans frais de licence ou ~1 à 3 €/mois).
-                    </p>
+                    <h3 data-i18n="sec2_title" class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Transparence des coûts</h3>
+                    <p data-i18n="sec2_desc" class="text-sm text-slate-600 dark:text-slate-400">Aucune marge cachée sur vos abonnements. Vos comptes d'outils (Make, API) restent votre propriété directe au prix coûtant (sans frais de licence ou ~1 à 3 €/mois).</p>
                 </div>
-
                 <div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800">
                     <i data-lucide="unlock" class="w-8 h-8 text-brand-600 mb-4"></i>
-                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Autonomie garantie</h3>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">
-                        Chaque projet est entièrement documenté et transmis. Vos équipes gardent la main sur leurs outils sans dépendance technique.
-                    </p>
+                    <h3 data-i18n="sec3_title" class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Autonomie garantie</h3>
+                    <p data-i18n="sec3_desc" class="text-sm text-slate-600 dark:text-slate-400">Chaque projet est entièrement documenté et transmis. Vos équipes gardent la main sur leurs outils sans dépendance technique.</p>
                 </div>
             </div>
         </section>
@@ -293,27 +266,24 @@
         <section id="methode" class="py-16 bg-slate-100/50 dark:bg-slate-900/50 border-t border-slate-200 dark:border-slate-800">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-12">
-                    <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-3">Méthode de travail</h2>
-                    <p class="text-slate-600 dark:text-slate-400 text-sm">3 étapes simples du premier échange au déploiement.</p>
+                    <h2 data-i18n="meth_title" class="text-3xl font-bold text-slate-900 dark:text-white mb-3">Méthode de travail</h2>
+                    <p data-i18n="meth_sub" class="text-slate-600 dark:text-slate-400 text-sm">3 étapes simples du premier échange au déploiement.</p>
                 </div>
-
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
                     <div class="flex flex-col items-center">
                         <div class="w-12 h-12 rounded-full bg-brand-600 text-white font-bold text-lg flex items-center justify-center mb-4">1</div>
-                        <h3 class="font-bold text-slate-900 dark:text-white mb-1">Cadrage & Audit</h3>
-                        <p class="text-xs text-slate-600 dark:text-slate-400">Échange ciblé de 30 min pour analyser vos processus et valider le périmètre.</p>
+                        <h3 data-i18n="m1_title" class="font-bold text-slate-900 dark:text-white mb-1">Cadrage &amp; Audit</h3>
+                        <p data-i18n="m1_desc" class="text-xs text-slate-600 dark:text-slate-400">Échange ciblé de 30 min pour analyser vos processus et valider le périmètre.</p>
                     </div>
-
                     <div class="flex flex-col items-center">
                         <div class="w-12 h-12 rounded-full bg-brand-600 text-white font-bold text-lg flex items-center justify-center mb-4">2</div>
-                        <h3 class="font-bold text-slate-900 dark:text-white mb-1">Conception & Tests</h3>
-                        <p class="text-xs text-slate-600 dark:text-slate-400">Création des automatisations dans un environnement sécurisé avec gestion d'erreurs.</p>
+                        <h3 data-i18n="m2_title" class="font-bold text-slate-900 dark:text-white mb-1">Conception &amp; Tests</h3>
+                        <p data-i18n="m2_desc" class="text-xs text-slate-600 dark:text-slate-400">Création des automatisations dans un environnement sécurisé avec gestion d'erreurs.</p>
                     </div>
-
                     <div class="flex flex-col items-center">
                         <div class="w-12 h-12 rounded-full bg-brand-600 text-white font-bold text-lg flex items-center justify-center mb-4">3</div>
-                        <h3 class="font-bold text-slate-900 dark:text-white mb-1">Mise en production</h3>
-                        <p class="text-xs text-slate-600 dark:text-slate-400">Déploiement des flux, remise de la documentation et prise en main par vos équipes.</p>
+                        <h3 data-i18n="m3_title" class="font-bold text-slate-900 dark:text-white mb-1">Mise en production</h3>
+                        <p data-i18n="m3_desc" class="text-xs text-slate-600 dark:text-slate-400">Déploiement des flux, remise de la documentation et prise en main par vos équipes.</p>
                     </div>
                 </div>
             </div>
@@ -323,43 +293,22 @@
         <section class="max-w-5xl mx-auto px-4 my-16">
             <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-8 backdrop-blur-sm">
                 <div class="max-w-3xl mb-8">
-                    <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-400 bg-brand-500/10 px-3 py-1 rounded-full mb-4">
-                        💡 Le réflexe automatisation
-                    </span>
-                    <h3 class="text-2xl sm:text-3xl font-bold text-white mb-3">
-                        Vous le faites plus de 3 fois par semaine ? <span class="text-brand-500">Loom & Logic peut l'automatiser.</span>
-                    </h3>
-                    <p class="text-slate-400 text-base leading-relaxed">
-                        Dès que vous vous surprenez à répéter manuellement la même action sur votre téléphone ou ordinateur, c'est le signe qu'un flux automatisé peut vous faire gagner des heures.
-                    </p>
+                    <span data-i18n="trig_badge" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-400 bg-brand-500/10 px-3 py-1 rounded-full mb-4">💡 Le réflexe automatisation</span>
+                    <h3 data-i18n="trig_title" class="text-2xl sm:text-3xl font-bold text-white mb-3">Vous le faites plus de 3 fois par semaine ? <span class="text-brand-500">Loom &amp; Logic peut l'automatiser.</span></h3>
+                    <p data-i18n="trig_desc" class="text-slate-400 text-base leading-relaxed">Dès que vous vous surprenez à répéter manuellement la même action sur votre téléphone ou ordinateur, c'est le signe qu'un flux automatisé peut vous faire gagner des heures.</p>
                 </div>
-        
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
                     <div class="bg-slate-950/50 border border-slate-800/80 p-4 rounded-xl">
-                        <div class="font-semibold text-slate-200 mb-2 flex items-center gap-2">
-                            <span>📑</span> Administratif & RH
-                        </div>
-                        <p class="text-slate-400 text-xs leading-normal">
-                            Créer des dossiers, envoyer le même mail de relance, copier des données client, intégration collaborateurs.
-                        </p>
+                        <div class="font-semibold text-slate-200 mb-2 flex items-center gap-2"><span>📑</span> <span data-i18n="trig1_t">Administratif &amp; RH</span></div>
+                        <p data-i18n="trig1_d" class="text-slate-400 text-xs leading-normal">Créer des dossiers, envoyer le même mail de relance, copier des données client, intégration collaborateurs.</p>
                     </div>
-        
                     <div class="bg-slate-950/50 border border-slate-800/80 p-4 rounded-xl">
-                        <div class="font-semibold text-slate-200 mb-2 flex items-center gap-2">
-                            <span>🤝</span> Commercial & Clients
-                        </div>
-                        <p class="text-slate-400 text-xs leading-normal">
-                            Prise de rendez-vous, suivi des demandes, accusés de réception, mise à jour CRM automatique.
-                        </p>
+                        <div class="font-semibold text-slate-200 mb-2 flex items-center gap-2"><span>🤝</span> <span data-i18n="trig2_t">Commercial &amp; Clients</span></div>
+                        <p data-i18n="trig2_d" class="text-slate-400 text-xs leading-normal">Prise de rendez-vous, suivi des demandes, accusés de réception, mise à jour CRM automatique.</p>
                     </div>
-        
                     <div class="bg-slate-950/50 border border-slate-800/80 p-4 rounded-xl">
-                        <div class="font-semibold text-slate-200 mb-2 flex items-center gap-2">
-                            <span>🏗️</span> Terrain, Chantiers & Achats
-                        </div>
-                        <p class="text-slate-400 text-xs leading-normal">
-                            Suivi fournisseurs, matériel, plannings d'intervention, gestion de stock et comptes-rendus.
-                        </p>
+                        <div class="font-semibold text-slate-200 mb-2 flex items-center gap-2"><span>🏗️</span> <span data-i18n="trig3_t">Terrain, Chantiers &amp; Achats</span></div>
+                        <p data-i18n="trig3_d" class="text-slate-400 text-xs leading-normal">Suivi fournisseurs, matériel, plannings d'intervention, gestion de stock et comptes-rendus.</p>
                     </div>
                 </div>
             </div>
@@ -369,38 +318,34 @@
         <section id="contact" class="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-white dark:bg-slate-900 p-8 sm:p-12 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
                 <div class="text-center mb-8">
-                    <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-2">Un projet d'automatisation ?</h2>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">Décrivez brièvement votre besoin. Premier échange sans engagement.</p>
+                    <h2 data-i18n="cont_title" class="text-3xl font-bold text-slate-900 dark:text-white mb-2">Un projet d'automatisation ?</h2>
+                    <p data-i18n="cont_sub" class="text-sm text-slate-600 dark:text-slate-400">Décrivez brièvement votre besoin. Premier échange sans engagement.</p>
                 </div>
-
-                <form action="https://api.web3forms.com/submit" method="POST" id="contact-form" class="space-y-4">
+                <form action="https://web3forms.com" method="POST" id="contact-form" class="space-y-4">
                     <input type="hidden" name="access_key" value="f63e544a-38ac-435e-ab33-57b9e7bd675a">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
-                            <label for="name" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Nom complet</label>
+                            <label for="name" data-i18n="form_name" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Nom complet</label>
                             <input type="text" id="name" name="nom" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm focus:ring-2 focus:ring-brand-500 outline-none">
                         </div>
                         <div>
-                            <label for="email" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Adresse e-mail</label>
+                            <label for="email" data-i18n="form_email" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Adresse e-mail</label>
                             <input type="email" id="email" name="email" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm focus:ring-2 focus:ring-brand-500 outline-none">
                         </div>
                     </div>
                     <div>
-                        <label for="message" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Description succincte du besoin</label>
+                        <label for="message" data-i18n="form_msg" class="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">Description succincte du besoin</label>
                         <textarea id="message" name="message" rows="4" required placeholder="Ex: automatiser la saisie des factures récurrentes dans mon CRM..." class="w-full px-4 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm focus:ring-2 focus:ring-brand-500 outline-none"></textarea>
                     </div>
-                    <button type="submit" class="w-full py-3 px-6 rounded-lg bg-brand-600 text-white font-semibold hover:bg-brand-700 transition-colors shadow-md text-sm">
-                        Envoyer la demande
-                    </button>
+                    <button type="submit" data-i18n="form_submit" class="w-full py-3 px-6 rounded-lg bg-brand-600 text-white font-semibold hover:bg-brand-700 transition-colors shadow-md text-sm">Envoyer la demande</button>
                     <p class="text-[11px] text-slate-500 dark:text-slate-400 text-center flex items-center justify-center gap-1 mt-2">
-                        <i data-lucide="lock" class="w-3 h-3"></i> Vos informations sont strictement utilisées pour répondre à votre demande.
+                        <i data-lucide="lock" class="w-3 h-3"></i> <span data-i18n="form_privacy">Vos informations sont strictement utilisées pour répondre à votre demande.</span>
                     </p>
                 </form>
-
                 <div id="form-success" class="hidden text-center py-8">
                     <i data-lucide="check-circle" class="w-12 h-12 text-emerald-500 mx-auto mb-3"></i>
-                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">Message envoyé !</h3>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">Merci pour votre intérêt. Je reviens vers vous sous 24h.</p>
+                    <h3 data-i18n="form_ok_title" class="text-xl font-bold text-slate-900 dark:text-white mb-1">Message envoyé !</h3>
+                    <p data-i18n="form_ok_desc" class="text-sm text-slate-600 dark:text-slate-400">Merci pour votre intérêt. Je reviens vers vous sous 24h.</p>
                 </div>
             </div>
         </section>
@@ -409,43 +354,163 @@
     <!-- Footer -->
     <footer class="border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-950 text-xs text-slate-500 dark:text-slate-400">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
-            <div>
-                <strong>Loom & Logic</strong> © 2026 — Intégration No-Code & IA pour TPE/PME
-            </div>
+            <div data-i18n="footer_copy"><strong>Loom &amp; Logic</strong> © 2026 — Intégration No-Code &amp; IA pour TPE/PME</div>
             <div class="flex flex-wrap justify-center gap-6">
-                <a href="mentions-legales.html" class="hover:underline">Mentions légales</a>
-                <a href="mentions-legales.html#confidentialite" class="hover:underline">Confidentialité</a>
-                <a href="scanflow-privacy.html" class="hover:underline">Confidentialité Scan Flow</a>
-                <a href="bureaucratie95-privacy.html" class="hover:underline">Confidentialité Bureaucratie 95</a>
+                <a href="mentions-legales.html" data-i18n="footer_legal" class="hover:underline">Mentions légales</a>
+                <a href="mentions-legales.html#confidentialite" data-i18n="footer_priv" class="hover:underline">Confidentialité</a>
+                <a href="scanflow-privacy.html" data-i18n="footer_sf" class="hover:underline">Confidentialité Scan Flow</a>
+                <a href="bureaucratie95-privacy.html" data-i18n="footer_b95" class="hover:underline">Confidentialité Bureaucratie 95</a>
             </div>
         </div>
     </footer>
 
-    <!-- JavaScript Logic -->
     <script>
-        // Init Lucide Icons
         lucide.createIcons();
-        const VIDEO_URL = "https://youtu.be/1MBOfdDLux4"; // Lien YouTube
+
+        const VIDEO_URL = "https://youtu.be";
         if (VIDEO_URL) {
             const box = document.getElementById('video-box');
-            let html;
             const yt = VIDEO_URL.match(/(?:youtu\.be\/|v=)([\w-]{11})/);
-            if (yt) html = `<iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/${yt[1]}" title="Présentation Loom & Logic" allowfullscreen></iframe>`;
-            else html = `<video class="w-full h-full" src="${VIDEO_URL}" controls preload="metadata"></video>`;
-            box.innerHTML = html;
+            box.innerHTML = yt
+                ? `<iframe class="w-full h-full" src="https://youtube-nocookie.com{yt[1]}" title="Loom & Logic Presentation" allowfullscreen></iframe>`
+                : `<video class="w-full h-full" src="${VIDEO_URL}" controls preload="metadata"></video>`;
         }
-        // Theme Toggle Script
+
         const themeToggleBtn = document.getElementById('theme-toggle');
-        
         themeToggleBtn.addEventListener('click', () => {
             document.documentElement.classList.toggle('dark');
         });
 
-        // Contact Form Feedback Handler
         function handleFormSubmit() {
             document.getElementById('contact-form').classList.add('hidden');
             document.getElementById('form-success').classList.remove('hidden');
         }
+
+        const translations = {
+            fr: {
+                page_title: "Loom & Logic | Automation No-Code & IA pour TPE/PME",
+                nav_about: "À propos", nav_offers: "Offres", nav_apps: "Applications mobiles",
+                nav_security: "Sécurité & Souveraineté", nav_method: "Méthode", nav_contact: "Contact", nav_cta: "Prendre contact",
+                hero_badge: "Automation No-Code & IA pour TPE/PME",
+                hero_title: 'Gagnez jusqu\'à <span class="text-brand-600 dark:text-brand-500">10h par semaine</span> sur vos tâches répétitives.',
+                hero_subtitle: "Loom & Logic conçoit des pipelines automatisés et sécurisés pour libérer vos équipes du travail administratif sans valeur ajoutée.",
+                hero_cta_primary: "Échanger sur votre projet", hero_cta_secondary: "Découvrir les offres",
+                trust_1: "100% Souverain & RGPD (Mistral)", trust_2: "Aucun abonnement caché", trust_3: "Déploiement rapide",
+                about_role: "Fondateur de Loom & Logic",
+                about_p1: "J'accompagne les TPE, PME et dirigeants pour automatiser leurs tâches répétitives, structurer leurs flux de données et intégrer l'IA dans leur quotidien.",
+                about_p2: '<strong class="text-slate-900 dark:text-white">Tout a commencé sur un chantier.</strong> Avec ma compagne, nous avons rénové seuls une maison en pierre bicentenaire : gros œuvre, électricité, plomberie, finitions. Partir de zéro, analyser un problème, se former en autodidacte et exécuter avec rigueur : c\'est la démarche que j\'applique aujourd\'hui au digital, au service de votre entreprise.',
+                video_caption: "Une démo concrète d'automatisation en moins de 2 minutes.",
+                offers_title: "Formules d'accompagnement",
+                offers_subtitle: "Une tarification transparente, sans engagement ni frais cachés. L'audit (350 €) est 100% déductible si vous poursuivez avec une offre.",
+                vat_excl: "HT",
+                p1_title: "Diagnostic & Cartographie", p1_sub: "Audit & modélisation de vos flux actuels.",
+                p1_f1: "Analyse de l'existant (AS-IS)", p1_f2: "Schéma cible Miro (TO-BE)", p1_f3: '<strong class="font-bold">Déduit à 100%</strong> si suite accordée', p1_cta: "Commander un audit",
+                p2_badge: "Recommandé", p2_title: "Pipeline d'Automation", p2_sub: "Interconnexion de vos outils métier.",
+                p2_no_audit: "Sans audit : 980 € HT", p2_after_audit: "après un audit (350 € déduits).",
+                p2_f1: "Liaison CRM, Mails, Formulaires", p2_f2: "Automatisation sur-mesure (Make)", p2_f3: "Tests & documentation livrée", p2_cta: "Lancer un projet",
+                p3_title: "Assistant Doc & IA", p3_sub: "Traitement intelligent de documents.",
+                p3_no_audit: "Sans audit : 1 650 € HT", p3_after_audit: "après un audit (350 € déduits).",
+                p3_f1: "Extraction auto de factures / devis", p3_f2: "Intégration IA Mistral AI / Gemini / OpenAI", p3_f3: "Validation humaine sécurisée", p3_cta: "Intégrer l'IA",
+                p4_title: "Projet Sur-Mesure", p4_sub: "Architecture & workflows complexes sur devis.", p4_price: "Sur devis", p4_note: "Audit préalable inclus ou déductible.",
+                p4_f1: "Analyse d'architecture dédiée", p4_f2: "Workflows multi-outils & APIs complexes", p4_f3: "Accompagnement & formation sur-mesure", p4_cta: "Discuter d'un projet",
+                p5_title: "Maintenance & Évolution", p5_sub: "Sérénité et continuité sur le long terme.", p5_unit: "HT / mois",
+                p5_f1: "Mises à jour régulières des API", p5_f2: "Surveillance et correction des scénarios", p5_f3: "Ajout continu de fonctionnalités", p5_f4: "Sans engagement", p5_cta: "Opter pour le suivi",
+                sec_title: "Une approche fiable & transparente", sec_sub: "Vos données restent sous votre contrôle strict.",
+                sec1_title: "Sécurité & Souveraineté", sec1_desc: 'Intégration recommandée avec <strong>Mistral AI</strong> (France/Europe) pour garantir la conformité RGPD et la souveraineté de vos données sensibles.',
+                sec2_title: "Transparence des coûts", sec2_desc: "Aucune marge cachée sur vos abonnements. Vos comptes d'outils (Make, API) restent votre propriété directe au prix coûtant (sans frais de licence ou ~1 à 3 €/mois).",
+                sec3_title: "Autonomie garantie", sec3_desc: "Chaque projet est entièrement documenté et transmis. Vos équipes gardent la main sur leurs outils sans dépendance technique.",
+                meth_title: "Méthode de travail", meth_sub: "3 étapes simples du premier échange au déploiement.",
+                m1_title: "Cadrage & Audit", m1_desc: "Échange ciblé de 30 min pour analyser vos processus et valider le périmètre.",
+                m2_title: "Conception & Tests", m2_desc: "Création des automatisations dans un environnement sécurisé avec gestion d'erreurs.",
+                m3_title: "Mise en production", m3_desc: "Déploiement des flux, remise de la documentation et prise en main par vos équipes.",
+                trig_badge: "💡 Le réflexe automatisation",
+                trig_title: 'Vous le faites plus de 3 fois par semaine ? <span class="text-brand-500">Loom & Logic peut l\'automatiser.</span>',
+                trig_desc: "Dès que vous vous surprenez à répéter manuellement la même action sur votre téléphone ou ordinateur, c'est le signe qu'un flux automatisé peut vous faire gagner des heures.",
+                trig1_t: "Administratif & RH", trig1_d: "Créer des dossiers, envoyer le même mail de relance, copier des données client, intégration collaborateurs.",
+                trig2_t: "Commercial & Clients", trig2_d: "Prise de rendez-vous, suivi des demandes, accusés de réception, mise à jour CRM automatique.",
+                trig3_t: "Terrain, Chantiers & Achats", trig3_d: "Suivi fournisseurs, matériel, plannings d'intervention, gestion de stock et comptes-rendus.",
+                cont_title: "Un projet d'automatisation ?", cont_sub: "Décrivez brièvement votre besoin. Premier échange sans engagement.",
+                form_name: "Nom complet", form_email: "Adresse e-mail", form_msg: "Description succincte du besoin",
+                form_placeholder: "Ex: automatiser la saisie des factures récurrentes dans mon CRM...",
+                form_submit: "Envoyer la demande", form_privacy: "Vos informations sont strictement utilisées pour répondre à votre demande.",
+                form_ok_title: "Message envoyé !", form_ok_desc: "Merci pour votre intérêt. Je reviens vers vous sous 24h.",
+                footer_copy: '<strong>Loom & Logic</strong> © 2026 — Intégration No-Code & IA pour TPE/PME',
+                footer_legal: "Mentions légales", footer_priv: "Confidentialité", footer_sf: "Confidentialité Scan Flow", footer_b95: "Confidentialité Bureaucratie 95"
+            },
+            en: {
+                page_title: "Loom & Logic | No-Code Automation & AI for Small Businesses",
+                nav_about: "About", nav_offers: "Services", nav_apps: "Mobile Apps",
+                nav_security: "Security & Privacy", nav_method: "How It Works", nav_contact: "Contact", nav_cta: "Book a Call",
+                hero_badge: "No-Code Automation & AI for Growing Businesses",
+                hero_title: 'Reclaim up to <span class="text-brand-600 dark:text-brand-500">10 hours a week</span> from repetitive busywork.',
+                hero_subtitle: "Loom & Logic builds reliable, custom-automated workflows that take manual admin work off your team's plate.",
+                hero_cta_primary: "Let's Talk About Your Project", hero_cta_secondary: "See Pricing & Packages",
+                trust_1: "100% EU-Hosted & GDPR-Ready (Mistral)", trust_2: "Zero Hidden Markups", trust_3: "Fast Turnaround",
+                about_role: "Founder, Loom & Logic",
+                about_p1: "I work directly with business owners and lean teams to eliminate repetitive tasks, connect disconnected tools, and put practical AI to work.",
+                about_p2: '<strong class="text-slate-900 dark:text-white">It all started on a renovation site.</strong> Together with my partner, I rebuilt a 200-year-old stone house from the ground up—masonry, wiring, plumbing, and finishing. Starting from scratch, figuring out how things fit together, and executing cleanly is the exact same craft I bring to automating your operations.',
+                video_caption: "Watch a real-world automation walkthrough in under 2 minutes.",
+                offers_title: "Clear, Upfront Pricing",
+                offers_subtitle: "No lock-in contracts or surprise fees. Your €350 workflow audit is 100% credited toward any build package.",
+                vat_excl: "excl. VAT",
+                p1_title: "Workflow Audit & Blueprint", p1_sub: "Full mapping of your current tools and bottlenecks.",
+                p1_f1: "Current process review (AS-IS)", p1_f2: "Visual target roadmap in Miro (TO-BE)", p1_f3: '<strong class="font-bold">100% credited</strong> if you move forward', p1_cta: "Book an Audit",
+                p2_badge: "Most Popular", p2_title: "Automation Pipeline", p2_sub: "Connect your everyday business apps seamlessly.",
+                p2_no_audit: "Without audit: €980 excl. VAT", p2_after_audit: "after audit (€350 credited).",
+                p2_f1: "CRM, inbox & web form sync", p2_f2: "Custom-built Make scenarios", p2_f3: "End-to-end testing & clear documentation", p2_cta: "Start a Build",
+                p3_title: "AI Document Assistant", p3_sub: "Automated reading, sorting & data entry for PDFs.",
+                p3_no_audit: "Without audit: €1,650 excl. VAT", p3_after_audit: "after audit (€350 credited).",
+                p3_f1: "Automatic invoice & quote extraction", p3_f2: "Mistral AI, Gemini, or OpenAI integration", p3_f3: "Built-in human approval checkpoints", p3_cta: "Add AI to Your Stack",
+                p4_title: "Custom Architecture", p4_sub: "Tailored multi-system builds for complex operations.", p4_price: "Custom Quote", p4_note: "Discovery audit included or credited.",
+                p4_f1: "Dedicated system architecture", p4_f2: "Multi-app workflows & custom API hooks", p4_f3: "Hands-on rollout & team training", p4_cta: "Scope Your Project",
+                p5_title: "Care & Continuous Growth", p5_sub: "Ongoing monitoring and improvements as you scale.", p5_unit: "excl. VAT / mo",
+                p5_f1: "Proactive API & connector updates", p5_f2: "Scenario monitoring & rapid fixes", p5_f3: "Monthly workflow tweaks & new features", p5_f4: "Cancel anytime", p5_cta: "Add Ongoing Care",
+                sec_title: "Built for Trust & Ownership", sec_sub: "Your data, your accounts, your control—from day one.",
+                sec1_title: "European Data Sovereignty", sec1_desc: 'Default support for <strong>Mistral AI</strong> (hosted in France/EU) so sensitive business and client data stays strictly GDPR-compliant.',
+                sec2_title: "At-Cost Software Billing", sec2_desc: "Zero markup on third-party tools. You own your Make and API accounts directly at cost (often free or €1–3/month).",
+                sec3_title: "No Vendor Lock-In", sec3_desc: "Every workflow comes with clear documentation and a walkthrough so your team understands and owns the setup.",
+                meth_title: "How We Work Together", meth_sub: "Three straightforward steps from first chat to live automation.",
+                m1_title: "1. Discovery & Audit", m1_desc: "A focused 30-minute call to map your bottlenecks and define quick wins.",
+                m2_title: "2. Build & Stress-Test", m2_desc: "I build your workflows in a safe sandbox with built-in error alerts.",
+                m3_title: "3. Launch & Handover", m3_desc: "We go live, hand over full documentation, and train your team.",
+                trig_badge: "💡 The Automation Rule of Thumb",
+                trig_title: 'Doing it more than 3 times a week? <span class="text-brand-500">Loom &amp; Logic can automate it.</span>',
+                trig_desc: "Whenever you catch yourself repeating the same clicks across tabs, emails, or spreadsheets, that's a workflow waiting to save you hours.",
+                trig1_t: "Admin & HR", trig1_d: "Creating client folders, sending payment reminders, copy-pasting records, onboarding new hires.",
+                trig2_t: "Sales & Client Ops", trig2_d: "Booking calls, tracking inbound leads, instant confirmations, automatic CRM updates.",
+                trig3_t: "Field, Sites & Purchasing", trig3_d: "Supplier follow-ups, equipment logs, job scheduling, stock alerts, and site reports.",
+                cont_title: "Got a Workflow in Mind?", cont_sub: "Tell me briefly what's slowing your team down. Free intro chat, zero pressure.",
+                form_name: "Your Name", form_email: "Work Email", form_msg: "What would you like to automate?",
+                form_placeholder: "E.g., automatically log incoming supplier invoices into our accounting tool...",
+                form_submit: "Send Message", form_privacy: "Your details are only used to reply to your message—never shared.",
+                form_ok_title: "Message Received!", form_ok_desc: "Thanks for reaching out. I'll get back to you within 24 hours.",
+                footer_copy: '<strong>Loom & Logic</strong> © 2026 — No-Code & AI Automation for Small Businesses',
+                footer_legal: "Legal Notice", footer_priv: "Privacy Policy", footer_sf: "Scan Flow Privacy", footer_b95: "Bureaucracy 95 Privacy"
+            }
+        };
+
+        function setLanguage(lang) {
+            const dict = translations[lang] || translations.fr;
+            document.documentElement.lang = lang;
+            document.title = dict.page_title;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) el.innerHTML = dict[key];
+            });
+            const msgInput = document.getElementById('message');
+            if (msgInput && dict.form_placeholder) msgInput.placeholder = dict.form_placeholder;
+            const langBtn = document.getElementById('lang-toggle');
+            if (langBtn) langBtn.textContent = lang === 'fr' ? 'EN' : 'FR';
+            localStorage.setItem('site_lang', lang);
+        }
+
+        const savedLang = localStorage.getItem('site_lang');
+        const browserLang = (navigator.language || navigator.userLanguage || 'fr').toLowerCase();
+        setLanguage(savedLang ? savedLang : (browserLang.startsWith('fr') ? 'fr' : 'en'));
+
+        document.getElementById('lang-toggle').addEventListener('click', () => {
+            setLanguage(document.documentElement.lang === 'en' ? 'fr' : 'en');
+        });
     </script>
 </body>
 </html>
