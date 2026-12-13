@@ -111,7 +111,7 @@
                         <!-- Interactive Phone Preview + Gallery Tabs -->
                         <div class="lg:col-span-5 flex flex-col items-center">
                             <div class="w-full max-w-[270px] rounded-[2rem] overflow-hidden border-4 border-slate-800 shadow-2xl bg-slate-950">
-                                <img id="sf-preview-img" src="sf_home_fr.jpg" alt="Capture d'écran Scan Flow" class="w-full h-auto block object-cover" />
+                                <img id="sf-preview-img" src="ecran_principal_fr.jpg" alt="Capture d'écran Scan Flow" onclick="openLightbox(this.src)" title="Cliquer pour agrandir" class="w-full h-auto block object-cover cursor-zoom-in hover:opacity-95 transition-opacity" />
                             </div>
                             <div class="flex flex-wrap justify-center gap-2 mt-4">
                                 <button type="button" onclick="setSfShot('home')" id="shot-btn-home" data-i18n="shot_1" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-brand-600 text-white transition-colors">1. Capture</button>
@@ -163,7 +163,7 @@
                     <h2 data-i18n="cont_title" class="text-3xl font-bold text-slate-900 dark:text-white mb-2">Un projet d'application Android ?</h2>
                     <p data-i18n="cont_sub" class="text-sm text-slate-600 dark:text-slate-400">Décrivez brièvement votre besoin. Premier échange sans engagement.</p>
                 </div>
-                <form action="https://web3forms.com" method="POST" id="contact-form" class="space-y-4">
+                <form action="https://api.web3forms.com/submit" method="POST" id="contact-form" class="space-y-4">
                     <input type="hidden" name="access_key" value="f63e544a-38ac-435e-ab33-57b9e7bd675a">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
@@ -212,6 +212,14 @@
             </div>
         </div>
     </footer>
+    
+    <!-- Lightbox Zoom Image -->
+    <div id="image-lightbox" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-4 cursor-zoom-out">
+        <button type="button" onclick="closeLightbox()" aria-label="Fermer" class="absolute top-5 right-5 p-2.5 rounded-full bg-slate-800/80 text-white hover:bg-slate-700 transition-colors">
+            <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="Aperçu agrandi" onclick="event.stopPropagation()" class="max-w-full max-h-[90vh] rounded-xl border border-slate-700 shadow-2xl object-contain cursor-default" />
+    </div>
 
     <script>
         lucide.createIcons();
@@ -285,6 +293,26 @@
                 footer_legal: "Legal Notice", footer_priv: "Privacy Policy", footer_sf: "Scan Flow Privacy", footer_b95: "Bureaucracy 95 Privacy"
             }
         };
+
+        function openLightbox(src) {
+            const lb = document.getElementById('image-lightbox');
+            const lbImg = document.getElementById('lightbox-img');
+            if (!lb || !lbImg) return;
+            lbImg.src = src;
+            lb.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lb = document.getElementById('image-lightbox');
+            if (!lb) return;
+            lb.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
 
         let currentSfShot = 'home';
 
