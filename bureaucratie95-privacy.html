@@ -63,116 +63,229 @@
     </header>
 
     <!-- Main Content -->
-    <main class="flex-grow py-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto w-full">
+    <main class="flex-grow py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto w-full">
         
-        <!-- Title Header -->
-        <div class="mb-10">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-950/50 border border-brand-200 dark:border-brand-800 text-brand-700 dark:text-brand-300 text-xs font-semibold uppercase tracking-wider mb-4">
-                <i data-lucide="smartphone" class="w-3.5 h-3.5"></i> Application Mobile Android
+        <!-- Hero Title Card -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm mb-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-950/60 border border-brand-200 dark:border-brand-800 text-brand-700 dark:text-brand-300 text-xs font-semibold uppercase tracking-wider">
+                    <i data-lucide="gamepad-2" class="w-3.5 h-3.5"></i> Application Mobile Android
+                </div>
+                <div class="flex items-center gap-2">
+                    <a href="#version-fr" class="px-2.5 py-1 rounded-md text-xs font-semibold bg-brand-600 text-white hover:bg-brand-700 transition-colors">FR • Français</a>
+                    <a href="#version-en" class="px-2.5 py-1 rounded-md text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">EN • English</a>
+                </div>
             </div>
+
             <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-3">
                 Politique de confidentialité — <span class="text-brand-600 dark:text-brand-500">Bureaucratie 95: Idle Clicker</span>
             </h1>
-            <p class="text-sm text-slate-500 dark:text-slate-400">
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">
                 <em>Bureaucracy 95: Idle Clicker</em> • Édité par <strong>Loom &amp; Logic</strong> • Dernière mise à jour : Novembre 2026
             </p>
+
+            <!-- Quick Highlights Banner -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-5 border-t border-slate-100 dark:border-slate-800">
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800">
+                    <i data-lucide="server-off" class="w-4 h-4 text-brand-600 dark:text-brand-400 shrink-0 mt-0.5"></i>
+                    <div class="text-xs">
+                        <p class="font-semibold text-slate-900 dark:text-white">Zéro serveur privé</p>
+                        <p class="text-slate-500 dark:text-slate-400">Progression locale sur appareil</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800">
+                    <i data-lucide="lock" class="w-4 h-4 text-brand-600 dark:text-brand-400 shrink-0 mt-0.5"></i>
+                    <div class="text-xs">
+                        <p class="font-semibold text-slate-900 dark:text-white">Chiffrement HTTPS/TLS</p>
+                        <p class="text-slate-500 dark:text-slate-400">Services officiels Google</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800">
+                    <i data-lucide="user-check" class="w-4 h-4 text-brand-600 dark:text-brand-400 shrink-0 mt-0.5"></i>
+                    <div class="text-xs">
+                        <p class="font-semibold text-slate-900 dark:text-white">Conformité RGPD</p>
+                        <p class="text-slate-500 dark:text-slate-400">Contrôle &amp; suppression</p>
+                    </div>
+                </div>
+            </div>
         </div>
 
         <!-- French Version Card -->
-        <section class="bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm mb-8 space-y-6">
-            <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-4">
-                <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                    <i data-lucide="shield-check" class="w-5 h-5 text-brand-600"></i> Version Française (RGPD)
+        <section id="version-fr" class="bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm mb-8 space-y-8 scroll-mt-24">
+            <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-5">
+                <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
+                    <span class="p-2 rounded-lg bg-brand-50 dark:bg-brand-950/70 text-brand-600 dark:text-brand-400">
+                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </span>
+                    Version Française (RGPD)
                 </h2>
-                <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">FR</span>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-950/70 text-brand-700 dark:text-brand-300 border border-brand-200 dark:border-brand-800">FR</span>
             </div>
 
-            <div class="space-y-4 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                <div>
-                    <h3 class="font-semibold text-slate-900 dark:text-white mb-1">1. Éditeur et Responsable du traitement</h3>
-                    <p>
-                        L'application mobile <strong>Bureaucratie 95: Idle Clicker</strong> (<em>Bureaucracy 95: Idle Clicker</em>) est éditée par <strong>Antoine Gaucherand</strong>, entrepreneur individuel exerçant sous le nom commercial <strong>Loom &amp; Logic</strong> (SIRET : 13171220000016 — 25 route de Cuzy, France).<br>
-                        Contact : <a href="mailto:contact@loomandlogic.fr" class="text-brand-600 dark:text-brand-400 hover:underline font-medium">contact@loomandlogic.fr</a>.
-                    </p>
+            <div class="space-y-6 text-sm sm:text-[15px] text-slate-600 dark:text-slate-300 leading-relaxed">
+                <!-- 1 -->
+                <div class="space-y-2">
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold">1</span>
+                        Éditeur et Responsable du traitement
+                    </h3>
+                    <div class="pl-8">
+                        <p>
+                            L'application mobile <strong>Bureaucratie 95: Idle Clicker</strong> (<em>Bureaucracy 95: Idle Clicker</em>) est éditée par <strong>Antoine Gaucherand</strong>, entrepreneur individuel exerçant sous le nom commercial <strong>Loom &amp; Logic</strong> (SIRET : 13171220000016 — 25 route de Cuzy, France).<br>
+                            Contact : <a href="mailto:contact@loomandlogic.fr" class="text-brand-600 dark:text-brand-400 hover:underline font-medium">contact@loomandlogic.fr</a>.
+                        </p>
+                    </div>
                 </div>
 
-                <div>
-                    <h3 class="font-semibold text-slate-900 dark:text-white mb-1">2. Données collectées et Services tiers</h3>
-                    <p class="mb-2">
-                        Loom &amp; Logic ne collecte, ne stocke ni ne revend aucune donnée personnelle nominative (nom, adresse postale, numéro de téléphone) sur ses propres serveurs. Votre progression de jeu est enregistrée localement sur votre appareil.
-                    </p>
-                    <p class="mb-2">Toutefois, l'application intègre des services officiels fournis par Google susceptibles de traiter certaines données techniques :</p>
-                    <ul class="space-y-2 pl-4 border-l-2 border-brand-500/40">
-                        <li>
-                            <strong class="text-slate-900 dark:text-white">Google AdMob (Publicités) :</strong> Utilisé pour afficher des publicités vidéo récompensées optionnelles. AdMob peut collecter l'identifiant publicitaire Android (Advertising ID), l'adresse IP et des données d'interaction afin de diffuser et mesurer les annonces.
-                        </li>
-                        <li>
-                            <strong class="text-slate-900 dark:text-white">Google Play Games Services (Classement &amp; Sauvegarde Cloud) :</strong> Permet de synchroniser votre sauvegarde dans le cloud et d'afficher votre grade sur le classement mondial via votre profil joueur Google Play Jeux.
-                        </li>
-                        <li>
-                            <strong class="text-slate-900 dark:text-white">Google Play Billing (Achats intégrés) :</strong> Gère de manière sécurisée les achats intégrés optionnels. Loom &amp; Logic n'a jamais accès à vos informations bancaires.
-                        </li>
-                    </ul>
+                <div class="space-y-3">
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold">2</span>
+                        Données collectées et Services tiers
+                    </h3>
+                    <div class="pl-8 space-y-3">
+                        <p>
+                            Loom &amp; Logic ne collecte, ne stocke ni ne revend aucune donnée personnelle nominative (nom, adresse postale, numéro de téléphone) sur ses propres serveurs. Votre progression de jeu est enregistrée localement sur votre appareil.
+                        </p>
+                        <p>Toutefois, l'application intègre des services officiels fournis par Google susceptibles de traiter certaines données techniques :</p>
+                        <div class="space-y-3 pt-1">
+                            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800">
+                                <p class="font-semibold text-slate-900 dark:text-white mb-1 flex items-center gap-2">
+                                    <i data-lucide="tv" class="w-4 h-4 text-brand-600 dark:text-brand-400"></i>
+                                    Google AdMob (Publicités)
+                                </p>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">
+                                    Utilisé pour afficher des publicités vidéo récompensées optionnelles. AdMob peut collecter l'identifiant publicitaire Android (Advertising ID), l'adresse IP et des données d'interaction afin de diffuser et mesurer les annonces.
+                                </p>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800">
+                                <p class="font-semibold text-slate-900 dark:text-white mb-1 flex items-center gap-2">
+                                    <i data-lucide="trophy" class="w-4 h-4 text-brand-600 dark:text-brand-400"></i>
+                                    Google Play Games Services (Classement &amp; Sauvegarde Cloud)
+                                </p>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">
+                                    Permet de synchroniser votre sauvegarde dans le cloud et d'afficher votre grade sur le classement mondial via votre profil joueur Google Play Jeux.
+                                </p>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800">
+                                <p class="font-semibold text-slate-900 dark:text-white mb-1 flex items-center gap-2">
+                                    <i data-lucide="credit-card" class="w-4 h-4 text-brand-600 dark:text-brand-400"></i>
+                                    Google Play Billing (Achats intégrés)
+                                </p>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">
+                                    Gère de manière sécurisée les achats intégrés optionnels. Loom &amp; Logic n'a jamais accès à vos informations bancaires.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
-                <div>
-                    <h3 class="font-semibold text-slate-900 dark:text-white mb-1">3. Sécurité et Conservation des données</h3>
-                    <p>
-                        Toutes les communications entre l'application et les services Google sont chiffrées en transit (HTTPS/TLS). Les sauvegardes cloud sont rattachées à votre compte Google Play Jeux et peuvent être supprimées à tout moment depuis les paramètres de votre compte Google.
-                    </p>
+                <div class="space-y-2">
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold">3</span>
+                        Sécurité et Conservation des données
+                    </h3>
+                    <div class="pl-8">
+                        <p>
+                            Toutes les communications entre l'application et les services Google sont chiffrées en transit (HTTPS/TLS). Les sauvegardes cloud sont rattachées à votre compte Google Play Jeux et peuvent être supprimées à tout moment depuis les paramètres de votre compte Google.
+                        </p>
+                    </div>
                 </div>
 
-                <div>
-                    <h3 class="font-semibold text-slate-900 dark:text-white mb-1">4. Vos droits</h3>
-                    <p>
-                        Conformément au RGPD, vous pouvez réinitialiser votre identifiant publicitaire ou désactiver la personnalisation des annonces à tout moment dans les paramètres de votre appareil Android (<em>Paramètres → Google → Annonces</em>). Pour toute question ou demande de suppression de données, écrivez à <a href="mailto:contact@loomandlogic.fr" class="text-brand-600 dark:text-brand-400 hover:underline font-medium">contact@loomandlogic.fr</a>.
-                    </p>
+                <div class="space-y-2">
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold">4</span>
+                        Vos droits
+                    </h3>
+                    <div class="pl-8">
+                        <p>
+                            Conformément au RGPD, vous pouvez réinitialiser votre identifiant publicitaire ou désactiver la personnalisation des annonces à tout moment dans les paramètres de votre appareil Android (<em>Paramètres → Google → Annonces</em>). Pour toute question ou demande de suppression de données, écrivez à <a href="mailto:contact@loomandlogic.fr" class="text-brand-600 dark:text-brand-400 hover:underline font-medium">contact@loomandlogic.fr</a>.
+                        </p>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- English Version Card -->
-        <section class="bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
-            <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-4">
-                <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                    <i data-lucide="globe" class="w-5 h-5 text-brand-600"></i> English Version (Privacy Policy)
+        <section id="version-en" class="bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-8 scroll-mt-24">
+            <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-5">
+                <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
+                    <span class="p-2 rounded-lg bg-brand-50 dark:bg-brand-950/70 text-brand-600 dark:text-brand-400">
+                        <i data-lucide="globe" class="w-5 h-5"></i>
+                    </span>
+                    English Version (Privacy Policy)
                 </h2>
-                <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">EN</span>
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-950/70 text-brand-700 dark:text-brand-300 border border-brand-200 dark:border-brand-800">EN</span>
             </div>
 
-            <div class="space-y-4 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                <div>
-                    <h3 class="font-semibold text-slate-900 dark:text-white mb-1">1. Publisher &amp; Data Controller</h3>
-                    <p>
-                        The mobile game <strong>Bureaucracy 95: Idle Clicker</strong> (<em>Bureaucratie 95: Idle Clicker</em>) is published by <strong>Antoine Gaucherand — Loom &amp; Logic</strong> (France).<br>
-                        Contact: <a href="mailto:contact@loomandlogic.fr" class="text-brand-600 dark:text-brand-400 hover:underline font-medium">contact@loomandlogic.fr</a>.
-                    </p>
+            <div class="space-y-6 text-sm sm:text-[15px] text-slate-600 dark:text-slate-300 leading-relaxed">
+                <!-- 1 -->
+                <div class="space-y-2">
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold">1</span>
+                        Publisher &amp; Data Controller
+                    </h3>
+                    <div class="pl-8">
+                        <p>
+                            The mobile game <strong>Bureaucracy 95: Idle Clicker</strong> (<em>Bureaucratie 95: Idle Clicker</em>) is published by <strong>Antoine Gaucherand — Loom &amp; Logic</strong> (France).<br>
+                            Contact: <a href="mailto:contact@loomandlogic.fr" class="text-brand-600 dark:text-brand-400 hover:underline font-medium">contact@loomandlogic.fr</a>.
+                        </p>
+                    </div>
                 </div>
+                <div class="space-y-3">
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold">2</span>
+                        Data Collected &amp; Third-Party Services
+                    </h3>
+                    <div class="pl-8 space-y-3">
+                        <p>
+                            Loom &amp; Logic does not collect, store, or sell personally identifiable information (such as your real name, physical address, or phone number) on private servers. Game progress is stored locally on your device.
+                        </p>
+                        <p>The application uses official Google third-party services that may process technical identifiers to operate:</p>
+                        <div class="space-y-3 pt-1">
+                            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800">
+                                <p class="font-semibold text-slate-900 dark:text-white mb-1 flex items-center gap-2">
+                                    <i data-lucide="tv" class="w-4 h-4 text-brand-600 dark:text-brand-400"></i>
+                                    Google AdMob
+                                </p>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">
+                                    Displays optional rewarded video ads and may collect your Android Advertising ID, IP address, and ad interaction metrics.
+                                </p>
+                            </div>
 
-                <div>
-                    <h3 class="font-semibold text-slate-900 dark:text-white mb-1">2. Data Collected &amp; Third-Party Services</h3>
-                    <p class="mb-2">
-                        Loom &amp; Logic does not collect, store, or sell personally identifiable information (such as your real name, physical address, or phone number) on private servers. Game progress is stored locally on your device.
-                    </p>
-                    <p class="mb-2">The application uses official Google third-party services that may process technical identifiers to operate:</p>
-                    <ul class="space-y-2 pl-4 border-l-2 border-brand-500/40">
-                        <li>
-                            <strong class="text-slate-900 dark:text-white">Google AdMob:</strong> Displays optional rewarded video ads and may collect your Android Advertising ID, IP address, and ad interaction metrics.
-                        </li>
-                        <li>
-                            <strong class="text-slate-900 dark:text-white">Google Play Games Services:</strong> Optionally syncs your cloud save and submits your highest ministry grade to the global leaderboard using your Play Games profile.
-                        </li>
-                        <li>
-                            <strong class="text-slate-900 dark:text-white">Google Play Billing:</strong> Securely processes optional in-app purchases. Loom &amp; Logic never has access to your payment details.
-                        </li>
-                    </ul>
+                            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800">
+                                <p class="font-semibold text-slate-900 dark:text-white mb-1 flex items-center gap-2">
+                                    <i data-lucide="trophy" class="w-4 h-4 text-brand-600 dark:text-brand-400"></i>
+                                    Google Play Games Services
+                                </p>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">
+                                    Optionally syncs your cloud save and submits your highest ministry grade to the global leaderboard using your Play Games profile.
+                                </p>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800">
+                                <p class="font-semibold text-slate-900 dark:text-white mb-1 flex items-center gap-2">
+                                    <i data-lucide="credit-card" class="w-4 h-4 text-brand-600 dark:text-brand-400"></i>
+                                    Google Play Billing
+                                </p>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">
+                                    Securely processes optional in-app purchases. Loom &amp; Logic never has access to your payment details.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-
-                <div>
-                    <h3 class="font-semibold text-slate-900 dark:text-white mb-1">3. Data Security &amp; User Rights</h3>
-                    <p>
-                        All data transmitted to Google services is encrypted in transit (HTTPS/TLS). You can reset your Advertising ID or opt out of personalized ads anytime in your Android device settings (<em>Settings → Google → Ads</em>). For any privacy or data deletion request, contact <a href="mailto:contact@loomandlogic.fr" class="text-brand-600 dark:text-brand-400 hover:underline font-medium">contact@loomandlogic.fr</a>.
-                    </p>
+                <div class="space-y-2">
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold">3</span>
+                        Data Security &amp; User Rights
+                    </h3>
+                    <div class="pl-8">
+                        <p>
+                            All data transmitted to Google services is encrypted in transit (HTTPS/TLS). You can reset your Advertising ID or opt out of personalized ads anytime in your Android device settings (<em>Settings → Google → Ads</em>). For any privacy or data deletion request, contact <a href="mailto:contact@loomandlogic.fr" class="text-brand-600 dark:text-brand-400 hover:underline font-medium">contact@loomandlogic.fr</a>.
+                        </p>
+                    </div>
                 </div>
             </div>
         </section>
