@@ -72,33 +72,32 @@
 
     <main>
         <!-- Hero Section -->
-        <section class="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <section class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
             <div class="text-center max-w-3xl mx-auto">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-950/50 border border-brand-200 dark:border-brand-800 text-brand-700 dark:text-brand-300 text-xs font-semibold uppercase tracking-wider mb-6">
-                    <i data-lucide="smartphone" class="w-3.5 h-3.5"></i> <span data-i18n="apps_badge">Android Natif • Kotlin, Jetpack Compose &amp; IA</span>
+                    <i data-lucide="smartphone" class="w-3.5 h-3.5"></i> <span data-i18n="hero_badge">Android Natif • Kotlin &amp; Jetpack Compose • IA</span>
                 </div>
-                <h1 data-i18n="apps_title" class="text-4xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-6 leading-tight">
-                    Développement d'applications <span class="text-brand-600 dark:text-brand-500">Android sur-mesure.</span>
+                <h1 data-i18n="hero_title" class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-6 leading-tight">
+                    Développement d'applications Android <span class="text-brand-600 dark:text-brand-500">sur-mesure &amp; IA.</span>
                 </h1>
-                <p data-i18n="apps_subtitle" class="text-lg text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
-                    Conception de bout en bout d'applications mobiles natives, fluides et connectées à vos outils métier — du prototype jusqu'à la mise en production sur le Google Play Store.
+                <p data-i18n="hero_subtitle" class="text-lg text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
+                    Conception de bout en bout d'applications mobiles natives, fluides et connectées — du prototype jusqu'à la mise en production sur le Google Play Store.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-brand-600 text-white font-semibold hover:bg-brand-700 transition-colors shadow-md">
-                        <span data-i18n="apps_cta_1">Discuter d'un projet mobile</span> <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                        <span data-i18n="hero_cta_1">Discuter d'un projet mobile</span> <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
                     </a>
-                    <a href="#scanflow" data-i18n="apps_cta_2" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-800 text-slate-700 dark:text-slate-200 font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                    <a href="#scanflow" data-i18n="hero_cta_2" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-800 text-slate-700 dark:text-slate-200 font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
                         Découvrir Scan Flow
                     </a>
                 </div>
                 <div class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-medium text-slate-500 dark:text-slate-400">
-                    <div class="flex items-center justify-center gap-2"><i data-lucide="code-2" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="apps_t1">100% Natif Kotlin / Compose</span></div>
-                    <div class="flex items-center justify-center gap-2"><i data-lucide="sparkles" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="apps_t2">IA &amp; Intégrations Google Cloud</span></div>
-                    <div class="flex items-center justify-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="apps_t3">Sécurité &amp; Conformité Google Play</span></div>
+                    <div class="flex items-center justify-center gap-2"><i data-lucide="code-2" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="trust_1">100% Natif Kotlin / Compose</span></div>
+                    <div class="flex items-center justify-center gap-2"><i data-lucide="sparkles" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="trust_2">Intégration IA &amp; Google Workspace</span></div>
+                    <div class="flex items-center justify-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="trust_3">Code propre &amp; maîtrisé</span></div>
                 </div>
             </div>
         </section>
-
         <!-- Scan Flow Featured Section -->
         <section id="scanflow" class="py-16 bg-slate-100/50 dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -323,6 +322,7 @@
                 const key = el.getAttribute('data-i18n');
                 if (dict[key]) el.innerHTML = dict[key];
             });
+            setSfShot(currentSfShot);
             const msgInput = document.getElementById('message');
             if (msgInput && dict.form_placeholder) msgInput.placeholder = dict.form_placeholder;
             const langBtn = document.getElementById('lang-toggle');
